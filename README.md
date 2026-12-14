@@ -1,29 +1,56 @@
 # 🏷️ Badgefill
 
-**Badgefill** turns the certificate or event name badge PDF you already designed in Canva (or Figma) into hundreds of named vector PDFs from a CSV or Excel roster, directly in your browser.
+**Badgefill** turns the certificate or event name badge PDF you already designed in Canva or Figma into named vector PDFs from a CSV or Excel roster, directly in your browser. It works with PDFs from Canva's free plan, so no Canva Pro is needed.
 
-🌐 **Website:** https://www.badgefill.com/
-🛠️ **Open Studio:** https://app.badgefill.com/
-💲 **Pricing:** https://www.badgefill.com/pricing
-🔒 **Privacy & Local Processing:** https://www.badgefill.com/privacy
+- 🌐 **Website:** https://www.badgefill.com/
+- ▶️ **Try the live demo (no sign-up):** https://app.badgefill.com/?tpl=sample-cert
+- 🛠️ **Open Studio:** https://app.badgefill.com/templates
+- 💲 **Pricing:** https://www.badgefill.com/pricing
+- 🔒 **Privacy & Local Processing:** https://www.badgefill.com/privacy
+
+![Badgefill editor workspace](https://www.badgefill.com/screenshots/editor-workspace.png)
 
 ## ✨ Why Badgefill
 
-- 🎨 **Keep your Canva design intact.** Upload the PDF you already designed instead of rebuilding layouts in another editor.
-- 📄 **True vector PDF output.** Crisp typography with 27 open-source, commercial-use fonts, or load your own `.ttf` / `.otf` fonts. Zero watermarks on every plan.
+- 🎨 **Keep your design intact.** Upload the PDF you already exported from Canva or Figma. Your original vector layout stays as it is, with no rebuilding in another editor.
+- 🧽 **Replace sample text cleanly.** Click the placeholder text on your design to erase it in place, so new names never overlap the old ones.
+- 🗂️ **Two ways to export.** Get one named PDF per row, like `1_Alice_Johnson.pdf`, in a ZIP with a `manifest.csv`, or a single print-ready merged multi-page PDF.
 - 🔐 **Browser-local generation.** Your spreadsheet rows and local photos stay in your browser and are never uploaded. It's free, unlimited, and needs no sign-up.
-- 🗂️ **One named PDF per row.** Get files like `1_Alice_Johnson.pdf`, plus a ZIP and a `manifest.csv`, with no manual splitting or renaming.
 - 📏 **Built for long names.** Preview your longest and shortest names, and let auto-shrink keep text from overflowing.
-- ☁️ **Optional Cloud Batch & REST API (Beta).** Need server-side batch runs or automated workflows? Pro plans and one-time credit packs are available when you want them.
+- 🔤 **Fonts, QR codes and numbering.** Use 27 open-source, commercial-use fonts or load your own `.ttf` / `.otf` fonts, add QR codes, and set custom certificate numbering.
+- 📄 **True vector output, zero watermarks** on every plan, including Free.
+- ☁️ **Optional EU Cloud Batch & REST API (Beta).** Need server-side batch runs or automated workflows? Pro plans and one-time credit packs are available when you want them.
 
 ## 🚀 How it works
 
 1. **Upload** the PDF you exported from Canva or Figma.
-2. **Click** the text you want to replace and map it to a column in your CSV or Excel file.
-3. **Export** one named PDF per row.
+2. **Click** the sample text you want to replace and map it to a column in your CSV or Excel file.
+3. **Preview** your longest name, then **export** named PDFs in a ZIP or one merged PDF.
+
+![Preview and export](https://www.badgefill.com/screenshots/preview-export.png)
+
+## 💲 Pricing
+
+| Plan | Price | What you get |
+|---|---|---|
+| Free | $0 | Unlimited browser-local generation, 2 saved templates, 50 one-time cloud documents after sign-in |
+| Pro | $19.9/month or $199/year | 15 saved templates, 1,000 cloud/API documents per month |
+| Credit Pack | $29 one-time | 1,000 cloud documents that never expire, no subscription |
+
+See the [pricing page](https://www.badgefill.com/pricing) for full details.
+
+## 🧰 Free tool: CSV Validator
+
+Check your roster before you generate. The [Free Online CSV Validator](https://www.badgefill.com/tools/csv-validator) runs in your browser, detects file encoding, flags duplicates, column errors, overly long text and Excel number formatting problems, and exports a clean UTF-8 file.
 
 ## 🎯 Intended Use
 
-Built for course completion certificates, workshop awards, appreciation letters, and conference or event name badges. Not intended for official government documents or regulated credentials.
+Built for course completion certificates, workshop attendance awards, appreciation letters, training recognition PDFs, and conference or event name badges.
+
+## 📬 Contact
+
+Questions or feedback: support@badgefill.com
+
+---
 
 *Canva is a trademark of Canva Pty Ltd. Badgefill is an independent tool and is not affiliated with, endorsed by, or sponsored by Canva.*
