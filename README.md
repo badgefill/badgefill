@@ -19,7 +19,7 @@
 - 📏 **Built for long names.** Preview your longest and shortest names, and let auto-shrink keep text from overflowing.
 - 🔤 **Fonts, QR codes and numbering.** Use 27 open-source, commercial-use fonts or load your own `.ttf` / `.otf` fonts, add QR codes, and set custom certificate numbering.
 - 📄 **True vector output, zero watermarks** on every plan, including Free.
-- ☁️ **Optional EU Cloud Batch & REST API (Beta).** Need server-side batch runs or automated workflows? Pro plans and one-time credit packs are available when you want them.
+- ☁️ **Optional EU cloud runs and automation (Beta).** Credit packs add one-time cloud batch runs; Pro adds saved templates, the REST API and automation integrations, including Zapier and Make via webhooks.
 
 ## 🚀 How it works
 
@@ -34,18 +34,18 @@
 | Plan | Price | What you get |
 |---|---|---|
 | Free | $0 | Unlimited browser-local generation, 2 saved templates, 50 one-time cloud documents after sign-in |
-| Pro | $19.9/month or $199/year | 15 saved templates, 1,000 cloud/API documents per month |
-| Credit Pack | $29 one-time | 1,000 cloud documents that never expire, no subscription |
+| Pro | $19.9/month or $199/year | 15 saved templates, 1,000 cloud/API documents per month, REST API, Zapier and Make via webhooks (Beta) |
+| Credit Pack | $29 one-time | 1,000 cloud documents that never expire, no subscription (API and automation not included) |
 
 See the [pricing page](https://www.badgefill.com/pricing) for full details.
 
 ## 🧰 Free tool: CSV Validator
 
-Check your roster before you generate. The [Free Online CSV Validator](https://www.badgefill.com/tools/csv-validator) runs in your browser, detects file encoding, flags duplicates, column errors, overly long text and Excel number formatting problems, and exports a clean UTF-8 file.
+Check your roster before you generate. The [Free Online CSV Validator](https://www.badgefill.com/tools/csv-validator) is processed 100% locally in your browser. It detects file encoding, flags duplicates, column errors, overly long text and Excel number formatting problems, and exports a clean UTF-8 file.
 
 ## 🎯 Intended Use
 
-Built for course completion certificates, workshop attendance awards, appreciation letters, training recognition PDFs, and conference or event name badges.
+Built for course completion certificates, workshop attendance awards, appreciation letters, training recognition PDFs, and event name badges.
 
 ## 📬 Contact
 
