@@ -1,6 +1,6 @@
 # 🏷️ Badgefill
 
-**Badgefill** turns the certificate or event name badge PDF you already designed in Canva or Figma into named vector PDFs from a CSV or Excel roster, directly in your browser. It works with PDFs from Canva's free plan, so no Canva Pro is needed.
+**Badgefill** turns the certificate or event name badge PDF you already designed in Canva or Figma into named vector PDFs from a CSV or Excel (`.xlsx`) roster, directly in your browser. It works with regular static (non-fillable) PDFs exported from Canva's free plan or Figma — no PDF form fields or Canva Pro needed.
 
 - 🌐 **Website:** https://www.badgefill.com/
 - ▶️ **Try the live demo (no sign-up):** https://app.badgefill.com/?tpl=sample-cert
@@ -12,18 +12,18 @@
 
 ## ✨ Why Badgefill
 
-- 🎨 **Keep your design intact.** Upload the PDF you already exported from Canva or Figma. Your original vector layout stays as it is, with no rebuilding in another editor.
+- 🎨 **Keep your design intact.** Upload the regular static PDF you already exported from Canva or Figma — no fillable PDF form fields needed. Your original vector layout stays as it is, with no rebuilding in another editor.
 - 🧽 **Replace sample text cleanly.** Click the placeholder text on your design to erase it in place, so new names never overlap the old ones.
 - 🗂️ **Two ways to export.** Get one named PDF per row, like `1_Alice_Johnson.pdf`, in a ZIP with a `manifest.csv`, or a single print-ready merged multi-page PDF.
-- 🔐 **Browser-local generation.** Your spreadsheet rows and local photos stay in your browser and are never uploaded. It's free, unlimited, and needs no sign-up.
+- 🔐 **Browser-local generation (default).** Your CSV/Excel rows and local photos stay in your browser and are never uploaded. The studio (`app.badgefill.com`) loads no third-party analytics or tracking scripts — you can check this in your browser's developer tools (you'll see your template PDF sent to our EU server for in-place erasing, and no request containing your spreadsheet rows). It's free, unlimited, and needs no sign-up.
 - 📏 **Built for long names.** Preview your longest and shortest names, and let auto-shrink keep text from overflowing.
 - 🔤 **Fonts, QR codes and numbering.** Use 27 open-source, commercial-use fonts or load your own `.ttf` / `.otf` fonts, add QR codes, and set custom certificate numbering.
 - 📄 **True vector output, zero watermarks** on every plan, including Free.
-- ☁️ **Optional EU cloud runs and automation (Beta).** Credit packs add one-time cloud batch runs; Pro adds saved templates, the REST API and automation integrations, including Zapier and Make via webhooks.
+- ☁️ **Strictly opt-in EU cloud runs and automation (Beta).** Credit packs add one-time cloud batch runs; Pro adds saved templates, the REST API and automation integrations, including Zapier and Make via webhooks.
 
 ## 🚀 How it works
 
-1. **Upload** the PDF you exported from Canva or Figma.
+1. **Upload** the static PDF you exported from Canva (PDF Standard or PDF Print) or Figma — no fillable form fields needed.
 2. **Click** the sample text you want to replace and map it to a column in your CSV or Excel file.
 3. **Preview** your longest name, then **export** named PDFs in a ZIP or one merged PDF.
 
